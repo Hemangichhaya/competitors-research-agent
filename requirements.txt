@@ -1,0 +1,9 @@
+langgraph
+dotenv
+langchain
+langchain-openai
+langchain-community
+selenium
+playwright
+youtube_transcript_api
+chromadb

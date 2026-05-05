@@ -1,0 +1,280 @@
+================================================================================
+title: AI
+url: https://www.theverge.com/ai-artificial-intelligence/archives/2
+publish_date: 2025-08-14T13:40:44+00:00
+content_chunks: 6 chunks
+source: www.theverge.com
+================================================================================
+
+================================================================================
+title: No title found
+url: https://www.theverge.com/ai-artificial-intelligence/763477/the-never-nude-smartphone#comments
+publish_date: 2025-08-21T14:45:31+00:00
+content_chunks: 2 chunks
+source: www.theverge.com
+================================================================================
+
+================================================================================
+title: No title found
+url: https://www.theverge.com/ai-artificial-intelligence/763477/the-never-nude-smartphone
+publish_date: 2025-08-21T14:45:31+00:00
+content_chunks: 2 chunks
+source: www.theverge.com
+================================================================================
+
+================================================================================
+title: No title found
+url: https://www.theverge.com/ai-artificial-intelligence/763380/an-ai-fakery-scandal-hits-wired-and-other-outlets#comments
+publish_date: 2025-08-21T13:23:44+00:00
+content_chunks: 1 chunks
+source: www.theverge.com
+================================================================================
+
+================================================================================
+title: No title found
+url: https://www.theverge.com/ai-artificial-intelligence/763380/an-ai-fakery-scandal-hits-wired-and-other-outlets
+publish_date: 2025-08-21T13:23:44+00:00
+content_chunks: 1 chunks
+source: www.theverge.com
+================================================================================
+
+================================================================================
+title: Report: Meta is hitting pause on AI hiring after its poaching spree
+url: https://techcrunch.com/2025/08/21/report-meta-is-hitting-pause-on-ai-hiring-after-its-poaching-spree/
+publish_date: 2025-08-21T06:25:15-07:00
+content_chunks: 2 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: OpenAI lawyers question Meta’s role in Elon Musk’s $97B takeover bid
+url: https://techcrunch.com/2025/08/21/openai-lawyers-question-metas-role-in-elon-musks-97b-takeover-bid/
+publish_date: 2025-08-21T17:31:38-07:00
+content_chunks: 4 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: Microsoft AI chief says it’s ‘dangerous’ to study AI consciousness
+url: https://techcrunch.com/2025/08/21/microsoft-ai-chief-says-its-dangerous-to-study-ai-consciousness/
+publish_date: 2025-08-21T10:52:53-07:00
+content_chunks: 7 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: Google’s AI Mode expands globally, adds new agentic features
+url: https://techcrunch.com/2025/08/21/googles-ai-mode-expands-globally-adds-new-agentic-features/
+publish_date: 2025-08-21T06:49:37-07:00
+content_chunks: 3 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: You can now talk to Google Photos to make your edits
+url: https://techcrunch.com/2025/08/20/you-can-now-talk-to-google-photos-to-make-your-edits/
+publish_date: 2025-08-20T09:00:00-07:00
+content_chunks: 3 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: YouTube Music celebrates 10 years with new features that help it compete with Spotify
+url: https://techcrunch.com/2025/08/21/youtube-music-celebrates-10-years-with-new-features-that-help-it-compete-with-spotify/
+publish_date: 2025-08-21T09:00:00-07:00
+content_chunks: 3 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: Struggling fusion power company General Fusion gets $22M lifeline from investors
+url: https://techcrunch.com/2025/08/21/struggling-fusion-power-company-general-fusion-gets-22m-lifeline-from-investors/
+publish_date: 2025-08-21T11:12:29-07:00
+content_chunks: 4 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: StrictlyVC at TechCrunch Disrupt 2025: Inside the LP Track
+url: https://techcrunch.com/2025/08/21/strictlyvc-at-techcrunch-disrupt-2025-inside-the-lp-track/
+publish_date: 2025-08-21T11:33:39-07:00
+content_chunks: 4 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: Report: Meta is hitting pause on AI hiring after its poaching spree
+url: https://techcrunch.com/2025/08/21/report-meta-is-hitting-pause-on-ai-hiring-after-its-poaching-spree/
+publish_date: 2025-08-21T06:25:15-07:00
+content_chunks: 2 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: Raising multiple rounds of venture capital might be wrong for your startup
+url: https://techcrunch.com/2025/08/21/raising-multiple-rounds-of-venture-capital-might-be-wrong-for-your-startup/
+publish_date: 2025-08-21T07:00:00-07:00
+content_chunks: 5 chunks
+source: techcrunch.com
+================================================================================
+
+================================================================================
+title: Copilot for all: Introducing Microsoft 365 Copilot Chat
+url: https://www.microsoft.com/en-us/microsoft-365/blog/2025/01/15/copilot-for-all-introducing-microsoft-365-copilot-chat/
+publish_date: 2025-01-15T06:00:00-08:00
+content_chunks: 3 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: In Argentina’s financial sector, software developers are partnering with AI to boost innovation
+url: https://news.microsoft.com/source/latam/features/ai/galicia-naranja-x-github-copilot/?lang=en
+publish_date: 1755608395
+content_chunks: 8 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: Microsoft incorporates OpenAI’s GPT-5 into consumer, developer and enterprise offerings
+url: https://news.microsoft.com/source/features/ai/openai-gpt-5/
+publish_date: 1754578140
+content_chunks: 5 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: AI for science: 5 ways it’s helping solve big challenges – from the lab to the field  - Source
+url: https://news.microsoft.com/source/features/ai/ai-for-science-5-ways-its-helping-solve-big-challenges-from-the-lab-to-the-field/
+publish_date: July 14, 2025
+content_chunks: 7 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: AI in Education Report: Insights to support teaching and learning
+url: https://www.microsoft.com/en-us/education/blog/2025/08/ai-in-education-report-insights-to-support-teaching-and-learning/
+publish_date: 2025-08-20T09:00:00-07:00
+content_chunks: 6 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: How to use COPILOT() in Excel for content creation | Satya Nadella posted on the topic | LinkedIn
+url: https://www.linkedin.com/posts/satyanadella_i-just-love-this-the-new-copilot-function-activity-7363257256714387459-3tYQ
+publish_date: 3d
+content_chunks: 2 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: Microsoft 365 Insider Blog
+url: https://techcommunity.microsoft.com/blog/microsoft365insiderblog/bring-ai-to-your-formulas-with-the-copilot-function-in-excel/4443487
+publish_date: August 18, 2025
+content_chunks: 4 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: ROG Xbox Ally Handhelds Launch October 16: Get Ready to Play!
+url: https://news.xbox.com/en-us/2025/08/20/rog-xbox-ally-handheld-release-date-october-features/
+publish_date: 1755696600
+content_chunks: 5 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: gamescom 2025: Meet the Teams Bringing Their Games to the Xbox Booth
+url: https://news.xbox.com/en-us/2025/08/18/gamescom-2025-meet-the-teams-xbox-booth/
+publish_date: 1755529200
+content_chunks: 18 chunks
+source: news.microsoft.com
+================================================================================
+
+================================================================================
+title: Ultra-Processed Mood: Appian Injects AI Deeper Into Business Workflows
+url: https://www.forbes.com/sites/adrianbridgwater/2024/08/19/ultra-processed-mood-appian-injects-ai-deeper-into-business-workflows/
+publish_date: Aug 20, 2025
+content_chunks: 7 chunks
+source: appian.com
+================================================================================
+
+================================================================================
+title: Big Tech is eating as much data as it can to win in AI — but it’s not ‘winner takes all,’ CEO says
+url: https://www.cnbc.com/2024/05/08/appian-ceo-on-big-tech-ai-strategy-competition-concerns-regulation.html
+publish_date: 2024-05-08T08:34:22+0000
+content_chunks: 6 chunks
+source: appian.com
+================================================================================
+
+================================================================================
+title: Bringing AI to Work
+url: https://appian.com/learn/resources/resource-center/whitepapers/2025/bringing-ai-to-work
+publish_date: Date not found
+content_chunks: 5 chunks
+source: appian.com
+================================================================================
+
+================================================================================
+title: Realizing Value from AI Agents in Your Business Processes
+url: https://appian.com/learn/resources/resource-center/webinars/2025/realizing-value-from-ai-agents-in-business-processes
+publish_date: Date not found
+content_chunks: 5 chunks
+source: appian.com
+================================================================================
+
+================================================================================
+title: Driving Business Impact with AI in Process
+url: https://appian.com/learn/resources/resource-center/webinars/2025/business-value-from-ai
+publish_date: Date not found
+content_chunks: 5 chunks
+source: appian.com
+================================================================================
+
+================================================================================
+title: ServiceNow ranks on Fortune 500® list for third year in a row
+url: https://www.servicenow.com/blogs/2025/servicenow-ranks-fortune-500-list
+publish_date: June 03, 2025
+content_chunks: 5 chunks
+source: www.servicenow.com
+================================================================================
+
+================================================================================
+title: Your customer has changed. Why hasn’t your CRM?
+url: https://www.servicenow.com/blogs/2025/reinventing-crm-why-hasnt-yours-changed
+publish_date: May 06, 2025
+content_chunks: 10 chunks
+source: www.servicenow.com
+================================================================================
+
+================================================================================
+title: Forrester: ServiceNow is a leader in low-code platforms for pro developers
+url: https://www.servicenow.com/blogs/2025/forrester-leader-low-code-platforms
+publish_date: May 22, 2025
+content_chunks: 5 chunks
+source: www.servicenow.com
+================================================================================
+
+================================================================================
+title: Meet your new AI agents for banking, technology, telecom, and public sector
+url: https://www.servicenow.com/blogs/2025/ai-agents-banking-telecom-public-sector
+publish_date: May 07, 2025
+content_chunks: 10 chunks
+source: www.servicenow.com
+================================================================================
+
+================================================================================
+title: ServiceNow CEO McDermott: ‘We’re Running The Table In CRM’
+url: https://www.crn.com/news/channel-news/2025/servicenow-ceo-mcdermott-we-re-running-the-table-in-crm
+publish_date: APRIL 24, 2025, 10:35 AM EDT
+content_chunks: 13 chunks
+source: www.servicenow.com
+================================================================================
+
+================================================================================
+title: Automation Anywhere unveils new range of agentic AI solutions
+url: https://yourstory.com/enterprise-story/2025/06/automation-anywhere-unveils-new-range-agentic-ai
+publish_date: June 24, 2025
+content_chunks: 3 chunks
+source: www.automationanywhere.com
+================================================================================
+
